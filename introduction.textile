@@ -1,0 +1,2 @@
+Apache Shiro是Java的一个安全框架。对比Spring Security，功能没有Spring Security等做的功能强大，但是在实际工作时 jee 互联网小型 项目  使用简单的Shiro即可
+
